@@ -1,0 +1,44 @@
+.telas{
+    
+    width: 400px;
+}
+#slogan{
+    text-align: center;
+}
+#logo{
+    display: block;
+    margin: 0 auto;
+    width:180px;
+}
+.contato{
+    color: rgb(0, 183, 255);
+    text-decoration: none;
+}
+body{
+    background-color: rgb(22, 22, 22);
+}
+P{
+    font-family: 'Courier New', Courier, monospace;
+    color: azure;
+}
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    color: azure;
+}
+
+h2{
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    color: azure;
+}
+
+h3{
+    font-family: 'Courier New', Courier, monospace;
+    color: azure;
+}
+
+li{
+    font-family: 'Courier New', Courier, monospace;
+    color: azure;
+}
